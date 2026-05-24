@@ -7,8 +7,8 @@ focused on building robust, efficient software systems.
 My work spans machine learning, computer graphics, and backend development,
 with an emphasis on turning complex ideas into practical, working solutions.
 
-I enjoy working on end-to-end projects — from data processing and algorithm design
-to implementation, optimization, and visualization — and I am particularly interested
+I enjoy working on end-to-end projects from data processing and algorithm design
+to implementation, optimization, and visualization and I am particularly interested
 in problems that require both analytical thinking and engineering intuition.
 
 ---
